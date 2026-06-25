@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Astrix - premium, futuristic, and sustainable footwear designed for ultimate comfort and style. Step into the future today.">
+    <title>Astrix | Premium Futuristic & Sustainable Shoes</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo-brand">
+                <span class="logo-dot"></span>Astrix
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#shop" class="nav-link">Shop</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#newsletter" class="nav-link">Join Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn search-toggle" id="btn-search-toggle" aria-label="Toggle Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn cart-toggle" id="btn-cart-toggle" aria-label="Open Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count" id="cart-badge-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="btn-mobile-menu" aria-label="Toggle Mobile Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Sticky Search Bar -->
+        <div class="search-overlay" id="search-overlay-bar">
+            <div class="search-bar-container">
+                <input type="text" id="input-search-query" placeholder="Search unique shoe models...">
+                <button class="search-close" id="btn-search-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-background">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-tag">Step into the Future</span>
+                    <h1 class="hero-title">Elevate Your Walk with <span class="text-highlight">Astrix</span></h1>
+                    <p class="hero-subtitle">Meticulously engineered footwear blending avant-garde designs, high-performance tech, and 100% sustainable materials. Walk light, walk forward.</p>
+                    <div class="hero-actions-row">
+                        <a href="#shop" class="btn btn-primary" id="btn-hero-shop">Explore Collection</a>
+                        <a href="#about" class="btn btn-outline" id="btn-hero-learn">Our Mission</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Eco-Friendly</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">4.9★</span>
+                            <span class="stat-label">Customer Rating</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">12k+</span>
+                            <span class="stat-label">Happy Walkers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/astrix_quantum.png" alt="Astrix Quantum Futuristic Shoe Preview" id="hero-interactive-img" class="floating-shoe">
+                    </div>
+                    <div class="shoe-showcase-selector">
+                        <button class="showcase-thumb active" data-target="assets/astrix_quantum.png" aria-label="View Quantum"><img src="assets/astrix_quantum.png" alt=""></button>
+                        <button class="showcase-thumb" data-target="assets/astrix_apex.png" aria-label="View Apex"><img src="assets/astrix_apex.png" alt=""></button>
+                        <button class="showcase-thumb" data-target="assets/astrix_zenith.png" aria-label="View Zenith"><img src="assets/astrix_zenith.png" alt=""></button>
+                        <button class="showcase-thumb" data-target="assets/astrix_vortex.png" aria-label="View Vortex"><img src="assets/astrix_vortex.png" alt=""></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Values / About Section -->
+        <section class="about-section" id="about">
+            <div class="about-container">
+                <div class="section-header">
+                    <span class="section-tag">Made for the Planet</span>
+                    <h2 class="section-title">Designed Without Compromise</h2>
+                    <p class="section-subtitle">We believe performance footwear shouldn't cost the Earth. Astrix merges cutting-edge aesthetics with responsible engineering.</p>
+                </div>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h3 class="value-title">Zero-Carbon Materials</h3>
+                        <p class="value-desc">Crafted using certified organic bamboo knit, bio-based TPU, and recycled ocean plastics. Vegan and responsibly sourced.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fa-solid fa-cloud"></i></div>
+                        <h3 class="value-title">Gravitational Comfort</h3>
+                        <p class="value-desc">Our proprietary air-infused cushioning system offers unparalleled energy return and a cloud-like walking experience.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon"><i class="fa-solid fa-palette"></i></div>
+                        <h3 class="value-title">Avant-Garde Designs</h3>
+                        <p class="value-desc">Striking shapes, customizable detailing, and unique light green accents defining the new era of streetwear aesthetics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop Section -->
+        <section class="shop-section" id="shop">
+            <div class="shop-container">
+                <div class="section-header">
+                    <span class="section-tag">Explore Store</span>
+                    <h2 class="section-title">The Astrix Collection</h2>
+                    <p class="section-subtitle">Discover unique models engineered for futuristic design and exceptional comfort.</p>
+                </div>
+
+                <!-- Filters & Controls -->
+                <div class="shop-controls">
+                    <div class="category-tabs" id="category-tabs-container">
+                        <button class="tab-btn active" data-category="all">All Models</button>
+                        <button class="tab-btn" data-category="Futuristic">Futuristic</button>
+                        <button class="tab-btn" data-category="Athletic">Athletic</button>
+                        <button class="tab-btn" data-category="Minimalist">Minimalist</button>
+                        <button class="tab-btn" data-category="Avant-Garde">Avant-Garde</button>
+                    </div>
+                    <div class="sort-filter-group">
+                        <div class="search-inline-wrapper">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" id="input-shop-search" placeholder="Search shoes...">
+                        </div>
+                        <div class="sort-wrapper">
+                            <label for="select-sort">Sort by:</label>
+                            <select id="select-sort" class="sort-select">
+                                <option value="featured">Featured</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Top Rated</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Listing Grid -->
+                <div class="products-grid" id="products-grid-container">
+                    <!-- Products will be dynamically generated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section" id="newsletter">
+            <div class="newsletter-container">
+                <div class="newsletter-content">
+                    <h2 class="newsletter-title">Join the Astrix Network</h2>
+                    <p class="newsletter-desc">Subscribe to receive exclusive access to early drops, limited edition restocks, and sustainable initiatives.</p>
+                    <form class="newsletter-form" id="newsletter-form-element">
+                        <div class="input-group">
+                            <input type="email" id="newsletter-email" placeholder="Enter your email address" required aria-label="Email Address">
+                            <button type="submit" class="btn btn-primary" id="btn-newsletter-submit">Subscribe</button>
+                        </div>
+                        <p class="newsletter-status" id="newsletter-status-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo logo-footer"><span class="logo-dot"></span>Astrix</a>
+                <p class="footer-tagline">Redefining streetwear through carbon-neutral designs and aerospace-grade comfort.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-column">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#shop">All Shoes</a></li>
+                    <li><a href="#shop">Futuristic Series</a></li>
+                    <li><a href="#shop">Athletic Series</a></li>
+                    <li><a href="#shop">Limited Edition</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#about">Sustainability</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ & Help</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 Astrix Inc. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer (Slide-out from Right) -->
+    <aside class="cart-drawer" id="cart-drawer-container">
+        <div class="cart-drawer-overlay" id="cart-drawer-overlay-bg"></div>
+        <div class="cart-drawer-content">
+            <div class="cart-drawer-header">
+                <h3>Your Bag (<span id="cart-drawer-item-count">0</span>)</h3>
+                <button class="close-btn" id="btn-cart-drawer-close" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items-wrapper" id="cart-items-list-container">
+                <!-- Cart items dynamically loaded here -->
+            </div>
+            <div class="cart-drawer-footer">
+                <div class="cart-summary-row">
+                    <span>Shipping</span>
+                    <span class="free-text">FREE</span>
+                </div>
+                <div class="cart-summary-row total-row">
+                    <span>Subtotal</span>
+                    <span class="total-price" id="cart-drawer-subtotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="btn-cart-checkout">Proceed to Checkout</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Product Detail Modal -->
+    <div class="modal" id="product-detail-modal">
+        <div class="modal-overlay" id="product-modal-overlay-bg"></div>
+        <div class="modal-content product-modal-content">
+            <button class="modal-close" id="btn-product-modal-close" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="product-modal-grid">
+                <div class="product-modal-visual">
+                    <img src="" alt="" id="product-modal-image">
+                </div>
+                <div class="product-modal-info">
+                    <span class="modal-product-category" id="product-modal-category">Category</span>
+                    <h3 class="modal-product-title" id="product-modal-title">Product Name</h3>
+                    <div class="modal-product-rating">
+                        <span class="rating-stars" id="product-modal-stars">★★★★★</span>
+                        <span class="rating-num" id="product-modal-rating-val">4.9</span>
+                    </div>
+                    <span class="modal-product-price" id="product-modal-price">$0.00</span>
+                    
+                    <p class="modal-product-desc" id="product-modal-desc">Product description goes here.</p>
+
+                    <div class="modal-product-options">
+                        <!-- Color Options -->
+                        <div class="option-group">
+                            <span class="option-label">Color Theme</span>
+                            <div class="color-options" id="product-modal-colors">
+                                <!-- Generated by JS -->
+                            </div>
+                        </div>
+                        
+                        <!-- Size Options -->
+                        <div class="option-group">
+                            <span class="option-label">Select Size (US Men)</span>
+                            <div class="size-options" id="product-modal-sizes">
+                                <button class="size-btn">7</button>
+                                <button class="size-btn">8</button>
+                                <button class="size-btn active">9</button>
+                                <button class="size-btn">10</button>
+                                <button class="size-btn">11</button>
+                                <button class="size-btn">12</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block" id="btn-modal-add-to-cart">Add to Bag</button>
+                    
+                    <div class="product-specs">
+                        <h4>Specifications</h4>
+                        <ul id="product-modal-specs">
+                            <!-- Generated by JS -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal-overlay" id="checkout-modal-overlay-bg"></div>
+        <div class="modal-content checkout-modal-content">
+            <button class="modal-close" id="btn-checkout-modal-close" aria-label="Close Checkout"><i class="fa-solid fa-xmark"></i></button>
+            <div class="checkout-layout">
+                <!-- Form Area -->
+                <div class="checkout-form-area">
+                    <h3>Secure Checkout</h3>
+                    
+                    <!-- Progress Bar -->
+                    <div class="checkout-steps">
+                        <div class="step active" id="step-indicator-shipping">Shipping</div>
+                        <div class="step-line"></div>
+                        <div class="step" id="step-indicator-payment">Payment</div>
+                    </div>
+
+                    <form id="checkout-form">
+                        <!-- Step 1: Shipping Address -->
+                        <div class="checkout-step-content" id="checkout-step-1">
+                            <h4 class="form-step-title">Shipping Details</h4>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="shipping-first-name">First Name</label>
+                                    <input type="text" id="shipping-first-name" placeholder="John" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="shipping-last-name">Last Name</label>
+                                    <input type="text" id="shipping-last-name" placeholder="Doe" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="shipping-email">Email Address</label>
+                                <input type="email" id="shipping-email" placeholder="john.doe@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="shipping-address">Address</label>
+                                <input type="text" id="shipping-address" placeholder="123 Future Way" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="shipping-city">City</label>
+                                    <input type="text" id="shipping-city" placeholder="Aero City" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="shipping-zip">Zip / Postal Code</label>
+                                    <input type="text" id="shipping-zip" placeholder="90001" required>
+                                </div>
+                            </div>
+                            <button type="button" class="btn btn-primary btn-block next-step-btn" id="btn-shipping-next">Continue to Payment</button>
+                        </div>
+
+                        <!-- Step 2: Payment Details -->
+                        <div class="checkout-step-content hidden" id="checkout-step-2">
+                            <h4 class="form-step-title">Payment Information</h4>
+                            <div class="form-group">
+                                <label for="payment-card-name">Cardholder Name</label>
+                                <input type="text" id="payment-card-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="payment-card-number">Card Number</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-credit-card"></i>
+                                    <input type="text" id="payment-card-number" placeholder="1234 5678 9101 1121" maxlength="19" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="payment-expiry">Expiry Date</label>
+                                    <input type="text" id="payment-expiry" placeholder="MM/YY" maxlength="5" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="payment-cvv">CVV</label>
+                                    <input type="password" id="payment-cvv" placeholder="•••" maxlength="4" required>
+                                </div>
+                            </div>
+                            
+                            <div class="checkout-actions">
+                                <button type="button" class="btn btn-outline prev-step-btn" id="btn-payment-prev">Back</button>
+                                <button type="submit" class="btn btn-primary" id="btn-submit-order">Complete Order ($0.00)</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Summary Area -->
+                <div class="checkout-summary-area">
+                    <h4>Order Summary</h4>
+                    <div class="checkout-items-list" id="checkout-summary-items">
+                        <!-- Dynamic items -->
+                    </div>
+                    <div class="summary-totals">
+                        <div class="summary-total-row">
+                            <span>Subtotal</span>
+                            <span id="checkout-summary-subtotal">$0.00</span>
+                        </div>
+                        <div class="summary-total-row">
+                            <span>Shipping</span>
+                            <span>FREE</span>
+                        </div>
+                        <div class="summary-total-row total-row">
+                            <span>Total</span>
+                            <span id="checkout-summary-total">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Success Modal -->
+    <div class="modal" id="order-success-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content success-modal-content">
+            <div class="success-icon-wrapper">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3>Thank You for Your Order!</h3>
+            <p>Your order has been placed successfully. A confirmation email has been sent to <span id="success-email-display" class="highlight-email">user@example.com</span>.</p>
+            <div class="order-id-box">
+                <span>Order Reference:</span>
+                <strong id="success-order-id">#ASTX-129481</strong>
+            </div>
+            <p class="estimated-delivery"><i class="fa-solid fa-truck-fast"></i> Estimated Delivery: 2-3 Business Days</p>
+            <button class="btn btn-primary" id="btn-success-close">Continue Shopping</button>
+        </div>
+        <div class="confetti-container" id="confetti-container"></div>
+    </div>
+
+    <!-- Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
